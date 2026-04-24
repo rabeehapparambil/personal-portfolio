@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio 2K26</title>
+    <meta
+      name="description"
+      content="A modern 2026-style personal portfolio template with projects, skills, and contact section."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="#home">Portfolio<span>2K26</span></a>
+        <nav>
+          <button id="menuToggle" class="menu-toggle" aria-label="Toggle menu">☰</button>
+          <ul id="navList" class="nav-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="tag">AVAILABLE FOR FREELANCE • 2026</p>
+            <h1>Hi, I'm Alex — I build clean, fast web experiences.</h1>
+            <p class="subtitle">
+              Product-minded developer focused on building polished interfaces and reliable back-end systems.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">View Projects</a>
+              <a class="btn btn-ghost" href="#contact">Get in Touch</a>
+            </div>
+          </div>
+          <div class="card stat-card">
+            <h2>Quick Stats</h2>
+            <ul>
+              <li><strong>4+</strong> years building production software</li>
+              <li><strong>20+</strong> shipped projects</li>
+              <li><strong>8</strong> ongoing client collaborations</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <h2>About Me</h2>
+          <p>
+            I design and develop digital products with a strong emphasis on performance, accessibility, and
+            maintainability. I enjoy transforming complex requirements into straightforward user experiences.
+          </p>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2>Featured Projects</h2>
+          <div class="project-grid">
+            <article class="card project">
+              <h3>Realtime Analytics Dashboard</h3>
+              <p>Interactive dashboard for tracking customer behavior with near-live data visualizations.</p>
+            </article>
+            <article class="card project">
+              <h3>Creator Marketplace</h3>
+              <p>Multi-tenant platform connecting creators with brands through campaign workflows.</p>
+            </article>
+            <article class="card project">
+              <h3>AI Support Assistant</h3>
+              <p>Internal support automation tool reducing response time by 45% with contextual suggestions.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="container">
+          <h2>Skills</h2>
+          <ul class="chip-list">
+            <li>TypeScript</li>
+            <li>React</li>
+            <li>Node.js</li>
+            <li>Python</li>
+            <li>PostgreSQL</li>
+            <li>Docker</li>
+            <li>AWS</li>
+            <li>CI/CD</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container">
+          <h2>Contact</h2>
+          <p>Interested in collaborating? Let's build something valuable together.</p>
+          <a class="btn btn-primary" href="mailto:alex@example.com">alex@example.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <small>© 2026 Alex Rivera. Built with purpose.</small>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
